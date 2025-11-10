@@ -4,9 +4,9 @@ import os
 # ajouter src au PYTHONPATH
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'src'))
 
-from src.menu_composite.menu import Menu
-from src.menu_composite.menu_item import MenuItem
-from src.menu_composite.waitress import Waitress
+from menu_composite.menu import Menu
+from menu_composite.menu_item import MenuItem
+from menu_composite.waitress import Waitress
 
 
 def run():

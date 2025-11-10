@@ -5,9 +5,9 @@ import os
 # Ajouter le répertoire `src` au PYTHONPATH pour permettre l'import du package
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 
-from src.menu_composite.menu import Menu
-from src.menu_composite.menu_item import MenuItem
-from src.menu_composite.waitress import Waitress
+from menu_composite.menu import Menu
+from menu_composite.menu_item import MenuItem
+from menu_composite.waitress import Waitress
 
 
 def test_specific_menu_printing(capsys):
